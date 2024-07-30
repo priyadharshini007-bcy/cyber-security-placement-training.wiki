@@ -39,18 +39,26 @@ CISCO PACKET TRACER:
                * Click the second server and click the desktop .
                * Click the first option IP configuration and set the IP for the second server.
 
-
-![Screenshot (46)](https://git
 ![Screenshot (49)](https://github.com/user-attachments/assets/1439da41-933d-468d-be6e-a66c5a2bb555)
-hub.com/user-attachments/assets/5d9dcb5c-ac6a-4142-8a02-67d566f8f341)
 
                * Click the PC and click the desktop.
                * Click the first option IP configuration and set the IP for the pc.
+
 ![Screenshot (50)](https://github.com/user-attachments/assets/ce65e392-8641-4f83-bcb9-5890d810f96a)
+
+               * Click the first server and click the first option IP configuration.
+               * Type the second server IP address in the DNS server box.
+
+![Screenshot (54)](https://github.com/user-attachments/assets/b696da9c-b528-43c0-af63-9b41aa0b4786)
+
+               * Click the second server and click the first option IP configuration.
+               * Type the first server IP address in the default gateway box.
+
+![Screenshot (55)](https://github.com/user-attachments/assets/3d37ad97-0e4a-4319-a81b-32c0e443d697)
 
                * Click the second server and click the services and touch the DNS option.
                * First click the DNS on button.
-               * Type any name (eg:priya.com) and put the first server IP address.
+               * Type any website name (eg.priya.com) and type the first server IP address in the address box.
                * Click the add option.
 
 ![Screenshot (51)](https://github.com/user-attachments/assets/81fe2011-4ba7-4362-892a-da84c2e7acec)
@@ -60,6 +68,13 @@ hub.com/user-attachments/assets/5d9dcb5c-ac6a-4142-8a02-67d566f8f341)
                * Set the DNS server IP in the second server IP address.
 
 ![Screenshot (52)](https://github.com/user-attachments/assets/e5a02c7b-27f2-4ffb-84db-418bc0c89ba6)
+
+               * Click the web browser and search the given website name.
+
+![Screenshot (53)](https://github.com/user-attachments/assets/89744077-0d33-417b-951e-bb01754a6a49)
+
+               * We saw the website page.
+
 
 
 
