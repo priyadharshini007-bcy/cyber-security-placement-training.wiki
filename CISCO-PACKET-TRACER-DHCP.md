@@ -37,8 +37,27 @@ CISCO PACKET TRACER:
 
 ![Screenshot (61)](https://github.com/user-attachments/assets/d54c414b-14da-46cb-aa8f-a81f57bd2486)
 
+             * Click the server and touch the desktop.
+             * Click the first option IP configuration.
+             * Set the IP address in the server.
+
+![Screenshot (68)](https://github.com/user-attachments/assets/587267cd-1f47-4bd1-9a6d-92c7c0259067)
+
+             * Click the first pc and touch the desktop.
+             * Click the first option IP configuration.
+             * Click the DHCP option.
+             * The IP address assign automatically.
+
+![Screenshot (69)](https://github.com/user-attachments/assets/5befd0c6-526a-4149-ad46-5970d7e95723)
+
+             * Above steps to flow the other pc and laptops to set the IP address.
              
+![Screenshot (70)](https://github.com/user-attachments/assets/93169559-e438-414b-b2da-695bee575b37)
 
+![Screenshot (71)](https://github.com/user-attachments/assets/64e8caf5-3249-4152-8ad4-0883db3e04a6)
 
+![Screenshot (72)](https://github.com/user-attachments/assets/5b811387-5d87-43b1-8489-99e1708dccf1)
 
+![Screenshot (73)](https://github.com/user-attachments/assets/720d2304-e177-496d-8aeb-fa4765fa9d92)
 
+![Screenshot (74)](https://github.com/user-attachments/assets/106ea412-37f4-487e-a4f0-3906a81630d7)
